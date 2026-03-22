@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="youtube.favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <title>YOUTUBE.COM</title>
+</head>
+<body>
+    <div class="caixa">
+        <header>
+            <section class="youtube" >
+                <img src="youtube.png">
+            </section>
+            <section class="pesquisa">
+                <input placeholder="  PESQUISA">
+            </section>
+            <section class="login">
+                <a href="login.html" target="_blank" ><img class="imagemlogin" src="login.ft.png"></a>
+            </section>
+        </header>
+        <main>
+            <section class="canal">
+                <img src="garfield.png" class="imagemcanal">
+                <p>CANAL <a herf="#">GARFIELD</a></p>
+            </section>
+            <section class="spacevideo">
+                <video class="videoone" controls>
+                    <source src="videoone.mp4" >
+                </video>
+            </section>
+        </main>
+        <aside>
+            <img class="imagemapoio" src="imagem1.jpg">
+            <img class="imagemapoio" src="imagem2.jpg">
+            <img class="imagemapoio" src="imagem3.jpg">
+            <img class="imagemapoio" src="imagem4.jpg">
+        </aside>
+        <footer>
+            <button onclick="likeOne()"  ondblclick="retornoOne()" id="b1" class="b1"><img class="like" src="Like.png"></button>
+            <button onclick="likeTwo()" ondblclick="retornoTwo()" class="b2" id="b2"><img src="Dislike.png" class="dislike" ></button>
+            <textarea class="coment" placeholder="COMENTÁRIO "></textarea>
+        </footer>
+    </div>
+
+    <script>
+        function likeOne()
+        {
+            let likeOne = document.getElementById("b1");
+            likeOne.style.backgroundColor = "gray";
+        }
+        function retornoOne()
+        {
+            let retorno1 = document.getElementById("b1");
+            retorno1.style.backgroundColor = "white";
+        }
+        function likeTwo()
+        {
+            let likeTwo = document.getElementById("b2");
+            likeTwo.style.backgroundColor = "gray";
+        }
+        function retornoTwo()
+        {
+            let retorno2 = document.getElementById("b2");
+            retorno2.style.backgroundColor = "white";
+        }
+        
+    </script>
+</body>
+</html>

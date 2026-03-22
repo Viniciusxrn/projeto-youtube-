@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="shortcut icon" href="youtube.favicon.png" type="image/x-icon">
+    <title>YOUTUBE.COM</title>
+</head>
+<body>
+    <section class="caixa">
+        <section class="login">
+            <img class="imagemyt" src="youtube.png">
+            <br><br>
+            <form>
+                <label for="email">EMAIL : </label>
+                <input id="email" type="email" placeholder="  DIGITE SEU EMAIL " required>
+                <br><br>
+                <label for="senha">SENHA : </label>
+                <input id="senha" placeholder="  DIGITE SUA SENHA " required>
+                <br><br><br>
+                <div class="button">
+                    <button class="buttonone" onmouseover="backCor()" id="buttonone" onmouseout="retornaCor()" onclick="mensagem()">ENVIAR</button>
+
+                </div>
+            </form>
+        </section>
+    </section>
+
+    <script>
+        function backCor()
+        {
+            let backCor = document.getElementById("buttonone");
+            backCor.style.backgroundColor = "aqua";
+            
+        }
+        function retornaCor()
+        {
+            let corNormal = document.getElementById("buttonone");
+            corNormal.style.backgroundColor = "white";
+        
+        }
+        function mensagem()
+        {
+        
+            let email = document.getElementById("email").value;
+            let senha = document.getElementById("senha").value;
+            alert(`SEU EMAIL : ${email} E SUA SENHA : ${senha}`);
+        
+        }
+    
+    </script>
+</body>
+</html>
